@@ -1,0 +1,6 @@
+GET /search?q=hello&category=all HTTP/1.1
+Host: 127.0.0.1:18080
+User-Agent: Mozilla/5.0
+Accept: text/html,application/xhtml+xml
+Connection: close
+

@@ -1,0 +1,10 @@
+POST /api/search HTTP/1.1
+Host: 127.0.0.1:18080
+User-Agent: Mozilla/5.0
+Accept: application/json
+Content-Type: application/json
+Cookie: session=demo-session-value
+X-CSRF-Token: demo-csrf-token
+Connection: close
+
+{"q":"hello","filters":{"category":"all","page":1}}

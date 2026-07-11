@@ -1,0 +1,11 @@
+{
+  "hosts": ["127.0.0.1"],
+  "deny_path_keywords": ["delete", "purchase", "payment", "withdraw"],
+  "redact_headers": ["authorization", "cookie", "x-csrf-token", "x-xsrf-token"],
+  "default_delay_seconds": 0.5,
+  "max_requests": 200,
+  "notes": [
+    "Demo scope file for local testing only.",
+    "For a real bounty, replace hosts with exact in-scope domains from the official program page."
+  ]
+}
